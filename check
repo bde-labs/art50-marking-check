@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+python3 -B -m unittest discover -s tests -p 'test_*.py' -v
+output="$(python3 -B -m art50_marking_check samples/clean-image.json --today 2026-12-01)"
+[[ "$output" == 'marking-due $.system.placed_on_market: [info] marking-due 2026-12-02 (1 days from --today)' ]]
