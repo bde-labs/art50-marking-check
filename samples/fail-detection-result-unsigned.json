@@ -1,0 +1,44 @@
+{
+  "system": {
+    "id": "synth-img-01",
+    "placed_on_market": "2026-07-15",
+    "monthly_eu_users": 2500000,
+    "closed_product": false
+  },
+  "outputs": [
+    {
+      "kind": "image",
+      "text_form": null,
+      "typical_tokens": null,
+      "layers": [
+        "signed-metadata",
+        "watermark"
+      ],
+      "metadata": {
+        "signed": true,
+        "timestamped": true,
+        "time_available": true
+      }
+    }
+  ],
+  "detection": {
+    "offered_as": [
+      "api"
+    ],
+    "covers": [
+      "signed-metadata",
+      "watermark"
+    ],
+    "free": true,
+    "result_fields": [
+      "content_hash",
+      "detector_id",
+      "timestamp"
+    ],
+    "result_signed": false
+  },
+  "interop": {
+    "option": "api",
+    "date": "2027-01-15"
+  }
+}
